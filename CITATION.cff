@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "KeePass → Bitwarden skills"
+message: Cite this snapshot if you use the migration guides. They are documentation, not a vault client.
+authors:
+  - given-names: Will
+    family-names: Bohn
+    orcid: https://orcid.org/0009-0006-8731-496X
+commit: 83dbf6756a5b813fe299514dbd8bb6852f2b9375
+license: MIT
+repository-code: https://github.com/willbohn/keepass-bitwarden-skills
+url: https://github.com/willbohn/keepass-bitwarden-skills/tree/83dbf6756a5b813fe299514dbd8bb6852f2b9375
+preferred-citation:
+  type: manual
+  title: "KeePass → Bitwarden skills"
+  authors:
+    - given-names: Will
+      family-names: Bohn
+      orcid: https://orcid.org/0009-0006-8731-496X
+  url: https://github.com/willbohn/keepass-bitwarden-skills/tree/83dbf6756a5b813fe299514dbd8bb6852f2b9375
+abstract: Harness-neutral agent skills for safe KeePass-to-Bitwarden migration, recovery, cleanup, and account separation.
+keywords:
+  - KeePass
+  - Bitwarden
+  - agent skills
+  - password migration
