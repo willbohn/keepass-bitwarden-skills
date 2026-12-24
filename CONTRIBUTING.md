@@ -24,11 +24,11 @@ for skill in skills/*; do
   uv run --frozen --no-dev --project "$VALIDATOR_DIR/skills-ref" skills-ref validate "$PWD/$skill"
 done
 git diff --check
-gitleaks dir --redact --no-banner .
-gitleaks git --redact --no-banner --log-opts="--all" .
+env -i PATH="$PATH" betterleaks fs --redact --silent --no-allow-signatures --validate=false --analyze=false .
+env -i PATH="$PATH" betterleaks git --redact --silent --no-allow-signatures --validate=false --analyze=false .
 ```
 
-The pinned upstream reference validator and its lockfile check Agent Skills package syntax; they are not migration software. CI runs that validator and pinned Gitleaks with read-only permissions. Review relative links and the actual staged files before publishing; scanners cannot detect every disclosure or unsafe instruction. Never put secret data in the checkout and rely on `.gitignore` to protect it.
+The pinned upstream reference validator and its lockfile check Agent Skills package syntax; they are not migration software. CI runs that validator and pinned [Betterleaks 2.0.3](https://github.com/betterleaks/betterleaks/releases/tag/v2.0.3) with read-only permissions. Put the verified release on PATH for local checks. The Git command covers HEAD and all local non-note refs by default. Findings and errors block publication. Keep validation and analysis off. Review relative links and the actual staged files before publishing; scanners cannot detect every disclosure or unsafe instruction. Never put secret data in the checkout and rely on `.gitignore` to protect it.
 
 There is no custom test framework or production-code test suite. The synthetic tables in each skill's reference document are review cases, not claims of live API or agent-behavior tests.
 

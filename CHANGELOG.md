@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+
+- Use Betterleaks 2.0.3 for local checks and the full-history CI scan. No vault access is needed.
+
 ### Added
 
 - A citation for the published guides, pinned to a public revision.
